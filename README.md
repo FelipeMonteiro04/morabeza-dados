@@ -25,7 +25,7 @@ pytest -v
 No início de cada sessão (a partir da Sessão 2), no terminal:
 
 ```bash
-bash obter_sessao.sh 2      # troca 2 pelo número da sessão
+bash obter_sessao.sh 2     
 ```
 
 ## Correr o resumo de vendas
