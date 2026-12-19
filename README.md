@@ -22,7 +22,7 @@ pytest -v
 
 ## Obter os ficheiros de uma sessão nova
 
-No início de cada sessão (a partir da Sessão 2), no terminal:
+No início de cada sessão:
 
 ```bash
 bash obter_sessao.sh 2     
